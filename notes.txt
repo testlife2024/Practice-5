@@ -2,3 +2,4 @@ Project tasks:
 1. Create exercises.
 2. Check answers.
 3. Track progress.
+Добавлен этап тестирования платформы подготовки к ОГЭ.
